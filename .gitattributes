@@ -1,0 +1,4 @@
+* text=auto
+*.rs linguist-language=Rust
+tools/** linguist-vendored
+assets/** linguist-vendored
