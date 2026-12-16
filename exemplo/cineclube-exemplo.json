@@ -1,0 +1,6 @@
+{
+  "cineclube": "Cineclube do Bairro",
+  "filmes": [{"titulo": "Maré Baixa", "genero": "documentário", "duracao_min": 74, "votos": 9}],
+  "sessoes": [{"filme": "Maré Baixa", "data": "2026-12-18", "capacidade": 30, "inscritos": 21, "comentada": true}],
+  "debates": [{"tema": "O mar como personagem", "interessados": 10}]
+}
