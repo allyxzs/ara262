@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+<rect width="720" height="380" fill="#141210"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">Cinema em Grupo — votação do cineclube</text>
+<text x="36" y="116" font-family="sans-serif" font-size="18" fill="#fde68a">Maré Baixa</text>
+<rect x="230" y="92" width="400" height="32" rx="16" fill="#292524"/>
+<rect x="230" y="92" width="400" height="32" rx="16" fill="#f59e0b"/>
+<text x="644" y="116" font-family="sans-serif" font-size="18" fill="#fff">31</text>
+<text x="36" y="184" font-family="sans-serif" font-size="18" fill="#fde68a">O Trem das Seis</text>
+<rect x="230" y="160" width="400" height="32" rx="16" fill="#292524"/>
+<rect x="230" y="160" width="309" height="32" rx="16" fill="#fbbf24"/>
+<text x="644" y="184" font-family="sans-serif" font-size="18" fill="#fff">24</text>
+<text x="36" y="252" font-family="sans-serif" font-size="18" fill="#fde68a">A Oficina</text>
+<rect x="230" y="228" width="400" height="32" rx="16" fill="#292524"/>
+<rect x="230" y="228" width="219" height="32" rx="16" fill="#d97706"/>
+<text x="644" y="252" font-family="sans-serif" font-size="18" fill="#fff">17</text>
+<text x="36" y="320" font-family="sans-serif" font-size="18" fill="#fde68a">Noite Sem Lua</text>
+<rect x="230" y="296" width="400" height="32" rx="16" fill="#292524"/>
+<rect x="230" y="296" width="154" height="32" rx="16" fill="#92400e"/>
+<text x="644" y="320" font-family="sans-serif" font-size="18" fill="#fff">12</text>
+</svg>
